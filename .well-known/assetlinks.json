@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.billescore.app",
+    "sha256_cert_fingerprints": ["F6:3F:CD:5E:DA:2F:A7:12:D2:D1:87:EC:A5:26:E5:6F:87:AD:08:CF:66:0B:8E:D6:DD:4A:66:40:54:F0:E9:C6"]
+  }
+}]

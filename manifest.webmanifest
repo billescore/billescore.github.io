@@ -1,0 +1,97 @@
+{
+ "name": "BilleScore: billeteras seguras",
+ "short_name": "BilleScore",
+ "description": "Seguridad de billeteras virtuales de Argentina, Chile y Uruguay: ranking, verificador de estafas, alertas y qué hacer si te estafaron.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#ffe600",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "/",
+ "orientation": "portrait",
+ "categories": [
+  "finance",
+  "security",
+  "utilities"
+ ],
+ "screenshots": [
+  {
+   "src": "screenshot-1.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Ranking de billeteras"
+  },
+  {
+   "src": "screenshot-2.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Verificador de estafas"
+  },
+  {
+   "src": "screenshot-3.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Mi caso: próximo paso y fechas límite"
+  },
+  {
+   "src": "screenshot-4.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Entrenamiento antiestafas"
+  }
+ ],
+ "share_target": {
+  "action": "./index.html",
+  "method": "GET",
+  "params": {
+   "title": "title",
+   "text": "text",
+   "url": "url"
+  }
+ },
+ "shortcuts": [
+  {
+   "name": "Verificar un mensaje",
+   "url": "./index.html#verificar",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Me estafaron",
+   "url": "./index.html#ayuda",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
