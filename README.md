@@ -33,6 +33,7 @@ Usamos solo información pública y nunca intentamos entrar a los sistemas de na
 
 ## Más
 
+- [Cómo está hecha, para técnicos](README-TECNICO.md)
 - [Política de privacidad](https://billescore.github.io/privacidad.html)
 - Contacto: **soportebillescore@gmail.com**
 
