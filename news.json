@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-30T13:17:28.868Z",
+ "updated": "2026-12-30T19:11:33.830Z",
  "note": "Titulares recopilados automáticamente de Google Noticias. BilleScore no los verificó.",
  "alerts": [],
  "items": [
+  {
+   "id": "el-bcu-mantiene-medidas-preventivas-mientras-midinero-sigue-afectada",
+   "d": "2026-12-30",
+   "w": [
+    "midinero"
+   ],
+   "t": "El BCU mantiene medidas preventivas mientras MiDinero sigue afectada por el ciberataque",
+   "src": "Uruguay Informe",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MU2hOaXZRYnc4TlE3c0phMWE4b1plX0lfdVlkcGw4WllyR0Ywb3huRnpvS2ZhTlYtbzI1UlU5aXAxcG93cVBwMVpDZ0k4TndGQkw5aURkUi00V3JlMXpjQjVLeldoQU5vem5MYUF6OGF2Zw?oc=5"
+  },
+  {
+   "id": "actuaciones-reservadas-y-alerta-por-ia-la-respuesta-del",
+   "d": "2026-12-30",
+   "w": [
+    "midinero"
+   ],
+   "t": "Actuaciones reservadas y alerta por IA: la respuesta del BCU tras el ciberataque que mantiene caída a MiDinero",
+   "src": "EL PAÍS Uruguay",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcDZVc193SU5nYjZJcFdlaElhRWdwXzZBTUd3YW4yekV2cGJBTWVwMlZwcTNzRGo0cGw4bUhwQjctd2lycTJmWkVzd3FHTjI2bXM5UFZGQTd3SzA5TXFyUlY1OURmVzJQeXgwNmtRbS1Qc3R2Unoxb2VuN1VmeEh1aU94TU1zWExoYmhacm1vN3hPWFVzNWFiUWsxU1dRMzhRYVRoa2pXb0V1dUhfajBuN0R3MTRMdU9yUXRpeTFkV21oZDJqcUc1cWhuQzl0V0FvM05hZnRpSXQ3VXIycWxHcExlRlc4RXRn?oc=5"
+  },
   {
    "id": "estafa-de-1-200-000-en-mercado-pago-multan",
    "d": "2026-12-29",
@@ -10,8 +30,8 @@
     "mercadopago"
    ],
    "t": "Estafa de $1.200.000 en Mercado Pago: multan a Mercado Libre y frenan bloqueos en WhatsApp",
-   "src": "ElSello.Info",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQXNLM1dZNTJpRmNkYUR6Y0N0LXl2STQ0d24zOGFUbVlfWWxIa1RWVGJUak5LMzUtMkxLTkhvblFNLXZDamJMNjA0RlNQNTNvYWZySEVfQUx6aC1DcUV3dS1RSnlPODBOdUx6VEZsa3Fwb2doNHRXNlJDMkxnVWJDSXp5Q3hESGRKMEFBSXlCcElucGdvNm41MjNncm5KRVoxQnMwcDIwR3Y2dUlWWWpOOHNfMVlOWDNXd1VXaE1B?oc=5"
+   "src": "iProfesional",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUm0zTlJWQ0xCWlZscFhnQWh0WVdadVM1bUpTLUlXX1RCT3dhVHFraU00a0c4S0Y2Ry13RkpxUmZIS1ItMWhBMEZrV2tXakN3Ym9XVVNCN1o5clV3eERndmlZYncwN0dWWnBWd0d3SnFCZDlkWTdhc2FCRExwa05LUmY2YUpNRl9rVzA1R2lNa2pvRmtFLW9YZ2M0NGpUTm50aGJpRlprRmR6U2U5WG5hUnA4Q1R1ZldCaWtqYmFpNG5qWXdhZC02aFJR0gHPAUFVX3lxTFBweEZPNHN0VDF2ZDRSYjBZa2NDYkN2dXZ6X1BJMUJkc2ZLMHVvcFB2S1pOS0VMWi02elJjWTBsVkdqV25FQmhRcTlCWlZaVVdPUkduNm8xM1RWR3BsdlBQOGl0OXpQdEREdDd5MGZ0RERqOWdSQjJmdnFXc2JsdDBaM3FqSmx1TkhkZi1mQU4yQXVtd3JsaHBqaTVFUEhPbVZWOExEY3JVRWFfQi1mQzZERU5FMmZwR25YOHhSOEJPNGJMWTBoTGJxbnhhR0liaw?oc=5"
   },
   {
    "id": "robo-de-dinero-en-mercado-pago-que-responsabilidad-tiene",
@@ -72,26 +92,6 @@
    "t": "BPS confirmó que el ciberataque a Midinero no afectará el pago de jubilaciones y pensiones",
    "src": "El Megáfono",
    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTVgyc3FBVXBMNGUxRFJLcEJaWjZEWjQ5MGdfZEJ5amZqU21OdjZyUWxGTzVrSU1nbTdxZjVUd1ZCd28wVEtXaWc0c1praFhYLU5JOVRhbFFQQm1LbGRyeVpSYThvUDFkZS1VdEFJZHhUM1hkcUYyR1hpZUFHSjdSY2VPX09qeUluTU41SWJUdEViSFRqeENIRjBIcE1FWGZ0SUZxVDVEMkxHTU5ZWFQyQjJYTQ?oc=5"
-  },
-  {
-   "id": "diputado-perrone-pidio-levantar-receso-parlamentario-por-ciberataque-a",
-   "d": "2026-12-25",
-   "w": [
-    "midinero"
-   ],
-   "t": "Diputado Perrone pidió levantar receso parlamentario por ciberataque a MiDinero que impidió pago de sueldos",
-   "src": "San José Ahora",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTjc3b05od0pBZnVXazE2b0syQUo5b1lkSXVPbktEU0pTSlpUbURKZFk5NFBqSXlPQlZlRjFEZnhFVlY5a25TY3ZjNVIzZ1pSYXpveDZnOUVBaTR2bFhJc0xWcnI1REdqdFd0MEtfX2FzM0xKWG5xTmdhUmwtOUlPckNCNzY4QUVHVnlta2FBWEhiRk1MWnRmSmZ1aXlUNFZBemJ4U0g1azhydDhramRYTU9JOS1ZdTdCYXNwTmNtcktyMm9hamM0ZjJacXA0TUZNNVVLa24tMTJzX3g5VEN3Ug?oc=5"
-  },
-  {
-   "id": "bps-aseguro-que-el-pago-de-sus-prestaciones-no",
-   "d": "2026-12-24",
-   "w": [
-    "midinero"
-   ],
-   "t": "BPS aseguró que el pago de sus prestaciones no se verá afectado por el ciberataque a MiDinero",
-   "src": "EL PAÍS Uruguay",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdTdzNER5VUNKM2MzTFE2TzR5NXpydzhVWFNnUGgtbERtRFRySXVUYnRhR3ZaRklGZXNBaW93UlhyamJ3VjFmWDFCMTc1aTFYYnF0UWVvYVp0SEd4M0l2bEMxYUJsT05rRTlaQUhNeGRjSm52RGtzWWN3UFh6bVk3TndrQ3FuRVItMDlsYlV0dDRNNXVUMDZneDJfaUZYaUFpam45T1VhX0lQUXdiTEdOekdLZmJmbWg4enA4NG5EbEx5cUNWOU4yNlpKN21TeEVHY3Fz?oc=5"
   },
   {
    "id": "mercado-pago-le-cerro-las-cuentas-tras-una-denuncia",
