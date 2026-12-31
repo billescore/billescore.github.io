@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-30T19:11:33.830Z",
+ "updated": "2026-12-31T01:20:07.630Z",
  "note": "Titulares recopilados automáticamente de Google Noticias. BilleScore no los verificó.",
  "alerts": [],
  "items": [
   {
-   "id": "el-bcu-mantiene-medidas-preventivas-mientras-midinero-sigue-afectada",
+   "id": "uruguay-no-es-ajeno-el-bcu-e-instituciones-firman",
    "d": "2026-12-30",
    "w": [
     "midinero"
    ],
-   "t": "El BCU mantiene medidas preventivas mientras MiDinero sigue afectada por el ciberataque",
+   "t": "\"Uruguay no es ajeno\": el BCU e instituciones firman compromiso con proteger a usuarios tras hackeo a MiDinero",
+   "src": "EL PAÍS Uruguay",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVFY3SUFMNTN3anUyc1BQZ3d3Mld4QnZBQ0pseENXbmFDSTdmQUNKMTdjTjRQV3dnakNDUTlqaE1pdkstdmtEWGhzcUU0SFJCWFpyNnBXcVgtUHRNRThmYkxhUFc3OVo5RXpaLVMwUUNDV1Q5VDZTVzJENDZzeVVlYlJUMmxRY19FdEQzNzM5LVQ5OWVQR2t5Wkhxbm5KbnZLZHFsZVhrWXlmQlozQm1fOVZrVXhscGJLbGNuVmctUXdHZTZYSHBacDU5RDRtWHp1ZS04eWR4c204SDAxTVdxN3VGUkMtQQ?oc=5"
+  },
+  {
+   "id": "midinero-sigue-afectada-por-el-ciberataque-y-el-bcu",
+   "d": "2026-12-30",
+   "w": [
+    "midinero"
+   ],
+   "t": "MiDinero sigue afectada por el ciberataque y el BCU toma medidas",
    "src": "Uruguay Informe",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MU2hOaXZRYnc4TlE3c0phMWE4b1plX0lfdVlkcGw4WllyR0Ywb3huRnpvS2ZhTlYtbzI1UlU5aXAxcG93cVBwMVpDZ0k4TndGQkw5aURkUi00V3JlMXpjQjVLeldoQU5vem5MYUF6OGF2Zw?oc=5"
   },
@@ -82,16 +92,6 @@
    "t": "MiDinero, entre el ciberataque y la polémica política",
    "src": "La Mañana",
    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXRycUlTckdTbmRIUmREUjZRYUNjNEpUOV8tTm5LMk9KYUNwRENYYmZ5andEVnVKNy0wUV9IMjY1MDI2OE5QeVF6eGIyd0xMcXpNbTc4NEZiT0xFTHptZGRYVHA3bXRLVmViMmhpOWdkSlFzVEd0enpYMjJRUEUxalhmaFhGUHd4NS1QQ1ItaERuUEhzaGswZkc2VQ?oc=5"
-  },
-  {
-   "id": "bps-confirmo-que-el-ciberataque-a-midinero-no-afectara",
-   "d": "2026-12-26",
-   "w": [
-    "midinero"
-   ],
-   "t": "BPS confirmó que el ciberataque a Midinero no afectará el pago de jubilaciones y pensiones",
-   "src": "El Megáfono",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTVgyc3FBVXBMNGUxRFJLcEJaWjZEWjQ5MGdfZEJ5amZqU21OdjZyUWxGTzVrSU1nbTdxZjVUd1ZCd28wVEtXaWc0c1praFhYLU5JOVRhbFFQQm1LbGRyeVpSYThvUDFkZS1VdEFJZHhUM1hkcUYyR1hpZUFHSjdSY2VPX09qeUluTU41SWJUdEViSFRqeENIRjBIcE1FWGZ0SUZxVDVEMkxHTU5ZWFQyQjJYTQ?oc=5"
   },
   {
    "id": "mercado-pago-le-cerro-las-cuentas-tras-una-denuncia",
